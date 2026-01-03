@@ -1,0 +1,35 @@
+# 音频处理
+pyaudio>=0.2.14
+numpy>=1.24.0
+scipy>=1.10.0
+
+# 唤醒词检测
+openwakeword>=0.5.0
+pvporcupine>=3.0.0  # Porcupine (Picovoice)
+
+# ASR - Faster-Whisper
+faster-whisper>=1.0.0
+torch>=2.0.0
+
+# ASR - Vosk
+vosk>=0.3.45
+
+# LLM - ChatGPT
+openai>=1.0.0
+
+# LLM - 豆包 (需要根据实际API调整)
+requests>=2.31.0
+
+# TTS - Edge-TTS
+edge-tts>=6.1.0
+
+# TTS - Piper
+piper-tts>=1.2.0
+onnxruntime>=1.16.0
+
+# 工具库
+asyncio>=3.4.3
+aiohttp>=3.9.0
+soundfile>=0.12.0
+#wave>=0.0.2
+
